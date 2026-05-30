@@ -112,13 +112,3 @@ The final cleaned dataset is stored as:
 cleaned_titanic.csv
 
 
-
-## Key Learning Outcomes
-
-- Data preprocessing is essential before training ML models.
-- Missing values can significantly impact model performance.
-- Categorical features must be converted into numerical form.
-- Outliers can skew model predictions.
-- Feature scaling improves model efficiency and accuracy.
-
-
